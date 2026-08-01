@@ -13,10 +13,10 @@
 # testing
 /coverage
 
-# next.js
-/.next/
-/.vinext/
-/out/
+# Angular
+/.angular/
+/dist/
+/.idea/
 
 # misc
 .DS_Store
@@ -35,8 +35,10 @@ yarn-error.log*
 .vercel
 
 # typescript
-next-env.d.ts
-/dist/
-/.wrangler/
-/outputs/
-/work/
+*.tsbuildinfo
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
