@@ -1,1 +1,17 @@
-<section class="cta container" id="contact"><div><div class="eyebrow">{{ translation.translate('contact.eyebrow') }}</div><h2>{{ translation.translate('contact.title') }}</h2><p>{{ translation.translate('contact.description') }}</p></div><button type="button" (click)="contact.startConsultation()">{{ translation.translate('contact.button') }} <span>↙</span></button></section>
+<section class="cta container" id="contact">
+  <div>
+    <div class="eyebrow">{{ translation.translate('contact.eyebrow') }}</div>
+    <h2>{{ translation.translate('contact.title') }}</h2>
+    <p>{{ translation.translate('contact.description') }}</p>
+  </div>
+  <div class="contact-actions">
+    <button class="email" type="button" (click)="contact.startEmail()">
+      <span class="contact-icon" aria-hidden="true">✉</span>
+      <span>{{ translation.translate('contact.emailButton') }}<small>{{ contact.emailAddress }}</small></span>
+    </button>
+    <button class="whatsapp" type="button" (click)="contact.startConsultation()">
+      <span class="contact-icon" aria-hidden="true">◉</span>
+      <span>{{ translation.translate('contact.whatsappButton') }}</span>
+    </button>
+  </div>
+</section>

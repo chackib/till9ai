@@ -55,6 +55,10 @@
     "title": "Make your business work smarter.",
     "description": "Tell us about a repetitive task and we will suggest the first step to automate it.",
     "button": "Talk to us now",
+    "whatsappButton": "Contact us on WhatsApp",
+    "emailButton": "Send us an email",
+    "emailSubject": "Automation consultation request - Till 9 AI",
+    "emailBody": "Hello Till 9 AI, I would like to discuss an automation project for my business.",
     "whatsappMessage": "Hello Till 9 AI, I would like to discuss an automation project for my business."
   },
   "footer": { "tagline": "Automation and AI solutions for ambitious businesses." }

@@ -55,6 +55,10 @@
     "title": "Faites travailler votre entreprise intelligemment.",
     "description": "Parlez-nous d'une tâche répétitive et nous vous proposerons la première étape pour l'automatiser.",
     "button": "Parler avec nous",
+    "whatsappButton": "Nous contacter sur WhatsApp",
+    "emailButton": "Nous envoyer un e-mail",
+    "emailSubject": "Demande de consultation en automatisation - Till 9 AI",
+    "emailBody": "Bonjour Till 9 AI, je souhaite discuter d'un projet d'automatisation pour mon entreprise.",
     "whatsappMessage": "Bonjour Till 9 AI, je souhaite discuter d'un projet d'automatisation pour mon entreprise."
   },
   "footer": { "tagline": "Solutions d'automatisation et d'IA pour les entreprises ambitieuses." }

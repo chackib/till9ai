@@ -1,1 +1,12 @@
-.cta{margin-bottom:70px;background:var(--lime);padding:65px 70px;border-radius:18px 4px;display:flex;justify-content:space-between;align-items:center}h2{font-size:48px;margin:15px 0 10px;letter-spacing:-2px}p{margin:0;color:#43564f}button{border:0;background:white;color:var(--ink);padding:17px 25px;min-width:190px;border-radius:7px;font-weight:800}button span{margin-right:15px}@media(max-width:700px){.cta{padding:45px 32px;flex-direction:column;align-items:flex-start;gap:30px;margin-inline:16px;width:auto}}
+.cta { margin-bottom: 70px; background: var(--lime); padding: 65px 70px; border-radius: 18px 4px; display: flex; justify-content: space-between; align-items: center; gap: 36px; }
+h2 { font-size: 48px; margin: 15px 0 10px; letter-spacing: -2px; }
+p { margin: 0; color: #43564f; }
+.contact-actions { display: flex; gap: 12px; flex-shrink: 0; }
+button { min-height: 58px; border-radius: 8px; padding: 11px 18px; display: flex; align-items: center; gap: 11px; text-align: start; font-weight: 800; }
+button > span:last-child { display: grid; gap: 3px; }
+button small { font-size: 10px; font-weight: 500; opacity: .72; direction: ltr; }
+.email { border: 1px solid rgba(16,42,42,.18); background: white; color: var(--ink); }
+.whatsapp { border: 1px solid var(--ink); background: var(--ink); color: white; }
+.contact-icon { width: 27px; height: 27px; border-radius: 50%; display: grid; place-items: center; background: rgba(217,255,67,.24); }
+@media (max-width: 960px) { .cta { flex-direction: column; align-items: flex-start; }.contact-actions { width: 100%; }button { flex: 1; } }
+@media (max-width: 600px) { .cta { padding: 45px 32px; margin-inline: 16px; width: auto; }.contact-actions { flex-direction: column; }button { width: 100%; } }
