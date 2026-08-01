@@ -1,0 +1,18 @@
+.card { position: relative; min-height: 425px; border: 1px solid var(--line); padding: 28px; border-radius: 12px; background: white; transition: transform .25s, border-color .25s; }
+.card:hover { transform: translateY(-7px); border-color: #a8bf61; }
+.featured { background: var(--green); color: white; border-color: var(--green); }
+.card-top { display: flex; justify-content: space-between; align-items: center; direction: ltr; }
+.icon { width: 48px; height: 48px; border-radius: 9px; display: grid; place-items: center; background: #f5f4ed; font-size: 22px; }
+.featured .icon { background: var(--lime); color: var(--ink); }
+.number { color: #a7b1ad; font-size: 12px; }
+.badge { display: inline-block; margin-top: 28px; background: var(--lime); color: var(--ink); padding: 5px 9px; border-radius: 20px; font-size: 9px; font-weight: 900; }
+h3 { direction: ltr; text-align: right; margin: 28px 0 12px; font-size: 24px; }
+.featured h3 { margin-top: 12px; }
+p { color: var(--muted); font-size: 13px; line-height: 1.8; }
+.featured p { color: #c4d4d1; }
+ul { margin: 22px 0; padding: 0; list-style: none; }
+li { font-size: 12px; margin: 12px 0; }
+li::before { content: "✓"; margin-left: 9px; color: #83a120; font-weight: 900; }
+.featured li::before { color: var(--lime); }
+a { position: absolute; bottom: 27px; font-size: 12px; font-weight: 900; }
+@media (max-width: 900px) { .card { min-height: 390px; } }

@@ -1,0 +1,26 @@
+{
+  "ar": {
+    "generic": "حدث خطأ غير متوقع. يرجى المحاولة مرة أخرى.",
+    "network": "تعذر الاتصال بالخادم. تحقق من اتصالك بالإنترنت.",
+    "translationLoad": "تعذر تحميل ملف الترجمة.",
+    "required": "هذا الحقل مطلوب.",
+    "invalidEmail": "يرجى إدخال بريد إلكتروني صحيح.",
+    "notFound": "المحتوى المطلوب غير موجود."
+  },
+  "fr": {
+    "generic": "Une erreur inattendue s'est produite. Veuillez réessayer.",
+    "network": "Impossible de contacter le serveur. Vérifiez votre connexion Internet.",
+    "translationLoad": "Impossible de charger le fichier de traduction.",
+    "required": "Ce champ est obligatoire.",
+    "invalidEmail": "Veuillez saisir une adresse e-mail valide.",
+    "notFound": "Le contenu demandé est introuvable."
+  },
+  "en": {
+    "generic": "An unexpected error occurred. Please try again.",
+    "network": "Unable to reach the server. Check your internet connection.",
+    "translationLoad": "Unable to load the translation file.",
+    "required": "This field is required.",
+    "invalidEmail": "Please enter a valid email address.",
+    "notFound": "The requested content was not found."
+  }
+}

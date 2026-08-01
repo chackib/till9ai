@@ -1,0 +1,61 @@
+{
+  "language": { "name": "English", "code": "EN" },
+  "meta": { "title": "Till 9 AI | Automation and AI for your business", "description": "AI and n8n automation, chatbots, and customer-service solutions for ambitious businesses." },
+  "nav": {
+    "ariaLabel": "Main navigation",
+    "homeAriaLabel": "Till 9 AI - Home",
+    "openMenu": "Open menu",
+    "services": "Services",
+    "process": "How we work",
+    "whyUs": "Why us",
+    "contact": "Contact",
+    "startProject": "Start your project",
+    "languageSelector": "Choose language"
+  },
+  "hero": {
+    "eyebrow": "We build systems that work for you",
+    "title": "Less time on tasks.",
+    "titleAccent": "More time to grow.",
+    "description": "We design intelligent automations that connect your tools, reduce errors, and turn repetitive work into systems that run around the clock.",
+    "consultation": "Get a free consultation",
+    "discover": "Discover our services",
+    "trustTitle": "Solutions designed for your business",
+    "trustDescription": "From an idea to a ready-to-use system"
+  },
+  "tools": { "ariaLabel": "Tools we work with", "title": "We work with your favorite tools" },
+  "services": {
+    "eyebrow": "What we offer",
+    "title": "Automation that understands your business,",
+    "titleAccent": "and shortens the path to growth.",
+    "mainBadge": "Main service",
+    "discover": "Discover the solution",
+    "description": "Practical solutions that begin with your daily challenges and end with a clear, fast, scalable system."
+  },
+  "serviceCatalog": {
+    "automation": { "description": "We turn repetitive business tasks into fast, clear, and reliable automated workflows.", "bullets": { "dataEntry": "Automated data entry", "gmailSheets": "Connect Gmail with Google Sheets", "reports": "Automatic reports and notifications" } },
+    "chatbots": { "description": "An intelligent assistant that understands customer questions and answers using your business information.", "bullets": { "support": "Instant customer support", "leads": "Lead qualification", "integration": "Connect with your website and tools" } },
+    "support": { "description": "A faster service experience by organizing requests, responses, and follow-ups.", "bullets": { "classify": "Automatic message classification", "tickets": "Create and track tickets", "alerts": "Alert the team at the right time" } }
+  },
+  "workflow": { "ariaLabel": "Visual example of an automated workflow", "active": "Active workflow", "newEmail": "New email", "aiAnalysis": "AI analysis", "updateData": "Update data", "lastRun": "Last run: now", "success": "Completed successfully", "savedHours": "hours saved every week", "automated": "Automated" },
+  "process": {
+    "eyebrow": "A clear process", "title": "From chaos to a system", "titleAccent": "in 3 steps.",
+    "steps": {
+      "understand": { "title": "Understand the process", "description": "We identify where time is lost and what can be improved." },
+      "build": { "title": "Build and test", "description": "We design the workflow and test every scenario before delivery." },
+      "deliver": { "title": "Deliver and improve", "description": "We explain and document the system, then support you as it grows." }
+    }
+  },
+  "stats": {
+    "alwaysOn": { "title": "Systems that never stop", "description": "Even when your team is out of the office." },
+    "errors": { "title": "Fewer manual errors", "description": "Organized, accurate data flow between your tools." },
+    "time": { "title": "Hours recovered every week", "description": "So your team can focus on customers and growth." }
+  },
+  "contact": {
+    "eyebrow": "Are you ready?",
+    "title": "Make your business work smarter.",
+    "description": "Tell us about a repetitive task and we will suggest the first step to automate it.",
+    "button": "Talk to us now",
+    "whatsappMessage": "Hello Till 9 AI, I would like to discuss an automation project for my business."
+  },
+  "footer": { "tagline": "Automation and AI solutions for ambitious businesses." }
+}

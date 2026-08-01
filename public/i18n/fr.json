@@ -1,0 +1,61 @@
+{
+  "language": { "name": "Français", "code": "FR" },
+  "meta": { "title": "Till 9 AI | Automatisation et IA pour votre entreprise", "description": "Solutions d'automatisation AI et n8n, chatbots et service client pour les entreprises ambitieuses." },
+  "nav": {
+    "ariaLabel": "Navigation principale",
+    "homeAriaLabel": "Till 9 AI - Accueil",
+    "openMenu": "Ouvrir le menu",
+    "services": "Services",
+    "process": "Notre méthode",
+    "whyUs": "Pourquoi nous",
+    "contact": "Contact",
+    "startProject": "Démarrer votre projet",
+    "languageSelector": "Choisir la langue"
+  },
+  "hero": {
+    "eyebrow": "Nous construisons des systèmes qui travaillent pour vous",
+    "title": "Moins de temps sur les tâches.",
+    "titleAccent": "Plus de temps pour grandir.",
+    "description": "Nous concevons des automatisations intelligentes qui connectent vos outils, réduisent les erreurs et transforment les tâches répétitives en systèmes disponibles 24h/24.",
+    "consultation": "Obtenir une consultation gratuite",
+    "discover": "Découvrir nos services",
+    "trustTitle": "Des solutions conçues pour votre activité",
+    "trustDescription": "De l'idée à un système prêt à l'emploi"
+  },
+  "tools": { "ariaLabel": "Outils avec lesquels nous travaillons", "title": "Nous travaillons avec vos outils préférés" },
+  "services": {
+    "eyebrow": "Ce que nous proposons",
+    "title": "Une automatisation qui comprend votre activité,",
+    "titleAccent": "et accélère votre croissance.",
+    "mainBadge": "Service principal",
+    "discover": "Découvrir la solution",
+    "description": "Des solutions concrètes qui partent de vos défis quotidiens et aboutissent à un système clair, rapide et évolutif."
+  },
+  "serviceCatalog": {
+    "automation": { "description": "Nous transformons vos tâches répétitives en workflows automatisés rapides, clairs et fiables.", "bullets": { "dataEntry": "Automatisation de la saisie de données", "gmailSheets": "Connexion de Gmail à Google Sheets", "reports": "Rapports et notifications automatiques" } },
+    "chatbots": { "description": "Un assistant intelligent qui comprend les questions de vos clients et répond à partir de vos données.", "bullets": { "support": "Assistance client instantanée", "leads": "Qualification des prospects", "integration": "Connexion à votre site et vos outils" } },
+    "support": { "description": "Une expérience de service plus rapide grâce à l'organisation des demandes, réponses et suivis.", "bullets": { "classify": "Classement automatique des messages", "tickets": "Création et suivi des tickets", "alerts": "Alertes à l'équipe au bon moment" } }
+  },
+  "workflow": { "ariaLabel": "Exemple visuel d'un workflow automatisé", "active": "Workflow actif", "newEmail": "Nouvel e-mail", "aiAnalysis": "Analyse par intelligence artificielle", "updateData": "Mise à jour des données", "lastRun": "Dernière exécution : maintenant", "success": "Exécution réussie", "savedHours": "heures économisées par semaine", "automated": "Automatisé" },
+  "process": {
+    "eyebrow": "Une méthode claire", "title": "Du désordre au système", "titleAccent": "en 3 étapes.",
+    "steps": {
+      "understand": { "title": "Comprendre le processus", "description": "Nous identifions les pertes de temps et les possibilités d'amélioration." },
+      "build": { "title": "Construire et tester", "description": "Nous concevons le workflow et testons chaque scénario avant livraison." },
+      "deliver": { "title": "Livrer et faire évoluer", "description": "Nous expliquons et documentons le système, puis restons disponibles pour son évolution." }
+    }
+  },
+  "stats": {
+    "alwaysOn": { "title": "Des systèmes toujours actifs", "description": "Même lorsque votre équipe n'est pas au bureau." },
+    "errors": { "title": "Moins d'erreurs manuelles", "description": "Un flux de données organisé et précis entre vos outils." },
+    "time": { "title": "Heures récupérées chaque semaine", "description": "Pour une équipe concentrée sur les clients et la croissance." }
+  },
+  "contact": {
+    "eyebrow": "Vous êtes prêt ?",
+    "title": "Faites travailler votre entreprise intelligemment.",
+    "description": "Parlez-nous d'une tâche répétitive et nous vous proposerons la première étape pour l'automatiser.",
+    "button": "Parler avec nous",
+    "whatsappMessage": "Bonjour Till 9 AI, je souhaite discuter d'un projet d'automatisation pour mon entreprise."
+  },
+  "footer": { "tagline": "Solutions d'automatisation et d'IA pour les entreprises ambitieuses." }
+}

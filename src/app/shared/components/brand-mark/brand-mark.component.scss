@@ -1,0 +1,4 @@
+.mark { width: 34px; height: 34px; position: relative; display: grid; place-items: center; transform: rotate(45deg); }
+.mark i { position: absolute; width: 16px; height: 16px; border: 3px solid var(--ink); border-radius: 4px; }
+.mark i:nth-child(2) { transform: translate(8px, -8px); border-color: #9abe2c; }
+.mark i:nth-child(3) { transform: translate(-8px, 8px); border-color: #35605c; }

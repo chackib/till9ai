@@ -1,0 +1,2 @@
+.services { padding-block: 110px; }.heading { display: grid; grid-template-columns: 1fr .7fr; align-items: end; gap: 80px; margin-bottom: 50px; }.heading h2 { margin: 21px 0 22px; font-size: clamp(38px,4.2vw,59px); line-height: 1.08; letter-spacing: -3px; }.heading h2 span { display: block; color: #78921d; }.heading > p { color: var(--muted); line-height: 2; padding-bottom: 15px; }.grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+@media (max-width: 900px) { .heading { grid-template-columns:1fr;gap:30px}.grid{grid-template-columns:1fr} }

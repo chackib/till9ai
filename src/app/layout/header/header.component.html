@@ -1,0 +1,16 @@
+<nav class="nav container" [attr.aria-label]="translation.translate('nav.ariaLabel')">
+  <a class="brand" href="#top" [attr.aria-label]="translation.translate('nav.homeAriaLabel')"><app-brand-mark /><span>TILL 9 <b>AI</b></span></a>
+  <button class="menu" type="button" [attr.aria-label]="translation.translate('nav.openMenu')" [attr.aria-expanded]="menuOpen()" (click)="toggleMenu()"><span></span><span></span></button>
+  <div class="links" [class.open]="menuOpen()">
+    <a href="#services" (click)="closeMenu()">{{ translation.translate('nav.services') }}</a>
+    <a href="#process" (click)="closeMenu()">{{ translation.translate('nav.process') }}</a>
+    <a href="#results" (click)="closeMenu()">{{ translation.translate('nav.whyUs') }}</a>
+    <a href="#contact" (click)="closeMenu()">{{ translation.translate('nav.contact') }}</a>
+  </div>
+  <div class="actions">
+    <select class="language" [value]="translation.currentLanguage()" (change)="changeLanguage($event)" [attr.aria-label]="translation.translate('nav.languageSelector')">
+      @for (language of translation.languages; track language.code) { <option [value]="language.code">{{ language.code.toUpperCase() }}</option> }
+    </select>
+    <button class="start" type="button" (click)="contact.startConsultation()">{{ translation.translate('nav.startProject') }} <span>↙</span></button>
+  </div>
+</nav>
