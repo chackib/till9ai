@@ -29,12 +29,25 @@
     "titleAccent": "and shortens the path to growth.",
     "mainBadge": "Main service",
     "discover": "Discover the solution",
+    "showMore": "See everything we automate",
     "description": "Practical solutions that begin with your daily challenges and end with a clear, fast, scalable system."
   },
   "serviceCatalog": {
     "automation": { "title": "Your tasks complete themselves", "description": "We turn repetitive business tasks into fast, clear, and reliable automated workflows.", "bullets": { "dataEntry": "Automated data entry", "gmailSheets": "Connect Gmail with Google Sheets", "reports": "Automatic reports and notifications" } },
     "chatbots": { "title": "Every customer gets an answer", "description": "An intelligent assistant that understands customer questions and answers using your business information.", "bullets": { "support": "Instant customer support", "leads": "Lead qualification", "integration": "Connect with your website and tools" } },
     "support": { "title": "Every request stays on track", "description": "A faster service experience by organizing requests, responses, and follow-ups.", "bullets": { "classify": "Automatic message classification", "tickets": "Create and track tickets", "alerts": "Alert the team at the right time" } }
+  },
+  "capabilities": {
+    "eyebrow": "Tasks handled for you",
+    "title": "What we automate",
+    "description": "Choose what takes too much of your time today. We help you manage it more simply.",
+    "whatsapp": "WhatsApp replies",
+    "telegram": "Telegram replies",
+    "appointments": "Appointment booking",
+    "customers": "Customer follow-up",
+    "social": "Social media",
+    "emails": "Emails",
+    "billing": "Billing"
   },
   "workflow": { "ariaLabel": "Visual example of an automated workflow", "active": "Active workflow", "newEmail": "New email", "newEmailDetail": "A customer request arrives", "aiAnalysis": "AI analysis", "aiAnalysisDetail": "The right response is prepared", "updateData": "Update data", "updateDataDetail": "The customer record is updated", "lastRun": "Last run: now", "success": "Completed successfully", "savedHours": "hours saved every week", "automated": "Automated" },
   "process": {

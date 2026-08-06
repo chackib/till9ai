@@ -9,7 +9,7 @@
   </div>
   <div class="actions">
     <select class="language" [value]="translation.currentLanguage()" (change)="changeLanguage($event)" [attr.aria-label]="translation.translate('nav.languageSelector')">
-      @for (language of translation.languages; track language.code) { <option [value]="language.code">{{ language.code.toUpperCase() }}</option> }
+      @for (language of translation.languages; track language.code) { <option [value]="language.code" [selected]="language.code === translation.currentLanguage()">{{ language.code.toUpperCase() }}</option> }
     </select>
     <button class="start" type="button" (click)="contact.startConsultation()">{{ translation.translate('nav.startProject') }} <span>↙</span></button>
   </div>

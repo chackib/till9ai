@@ -11,13 +11,13 @@ export class TranslationService {
   private readonly document = inject(DOCUMENT);
   private readonly title = inject(Title);
   private readonly meta = inject(Meta);
-  private readonly storageKey = 'till9-language-v2';
+  private readonly storageKey = 'till9-language-v3';
   private readonly translations = signal<TranslationDictionary>({});
 
   readonly languages: readonly LanguageOption[] = [
-    { code: 'ar', label: 'العربية', direction: 'rtl' },
     { code: 'fr', label: 'Français', direction: 'ltr' },
-    { code: 'en', label: 'English', direction: 'ltr' }
+    { code: 'en', label: 'English', direction: 'ltr' },
+    { code: 'ar', label: 'العربية', direction: 'rtl' }
   ];
   readonly currentLanguage = signal<LanguageCode>(this.readStoredLanguage());
   readonly loading = signal(false);

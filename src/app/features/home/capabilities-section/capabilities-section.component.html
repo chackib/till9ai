@@ -1,0 +1,12 @@
+<section class="capabilities container" id="capabilities" aria-labelledby="capabilities-title">
+  <div class="intro">
+    <div class="eyebrow">{{ translation.translate('capabilities.eyebrow') }}</div>
+    <h2 id="capabilities-title">{{ translation.translate('capabilities.title') }}</h2>
+    <p>{{ translation.translate('capabilities.description') }}</p>
+  </div>
+  <ul>
+    @for (key of capabilityKeys; track key) {
+      <li><span aria-hidden="true">✓</span>{{ translation.translate(key) }}</li>
+    }
+  </ul>
+</section>

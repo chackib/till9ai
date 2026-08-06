@@ -39,6 +39,7 @@
     "titleAccent": "Plus de temps pour vendre.",
     "mainBadge": "Le choix le plus demandé",
     "discover": "Demander ma consultation gratuite",
+    "showMore": "Voir tout ce que nous automatisons",
     "description": "Un commerçant suit ses demandes sans tableur. Une salle de sport répond aux questions même le soir, et une boutique en ligne traite ses commandes plus vite."
   },
   "serviceCatalog": {
@@ -69,6 +70,18 @@
         "alerts": "Votre équipe est prévenue au bon moment"
       }
     }
+  },
+  "capabilities": {
+    "eyebrow": "Des tâches prises en charge",
+    "title": "Ce que nous automatisons",
+    "description": "Choisissez ce qui vous fait perdre du temps aujourd'hui. Nous vous aidons à le gérer plus simplement.",
+    "whatsapp": "Réponses WhatsApp",
+    "telegram": "Réponses Telegram",
+    "appointments": "Prise de rendez-vous",
+    "customers": "Suivi des clients",
+    "social": "Réseaux sociaux",
+    "emails": "Emails",
+    "billing": "Facturation"
   },
   "workflow": {
     "ariaLabel": "Exemple d'une demande client traitée sans attente",
