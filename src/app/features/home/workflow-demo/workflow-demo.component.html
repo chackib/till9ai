@@ -3,9 +3,9 @@
   <div class="workflow-card">
     <div class="head"><div><span class="live-dot"></span> {{ translation.translate('workflow.active') }}</div><span>•••</span></div>
     <div class="flow">
-      <div class="node"><span class="node-icon mail">M</span><div><b>{{ translation.translate('workflow.newEmail') }}</b><small>Gmail trigger</small></div><em>✓</em></div><i></i>
-      <div class="node ai-node"><span class="node-icon ai">✦</span><div><b>{{ translation.translate('workflow.aiAnalysis') }}</b><small>OpenAI classifies data</small></div><em>✓</em></div><i></i>
-      <div class="node"><span class="node-icon sheet">▦</span><div><b>{{ translation.translate('workflow.updateData') }}</b><small>Google Sheets</small></div><em>✓</em></div>
+      <div class="node"><span class="node-icon mail">M</span><div><b>{{ translation.translate('workflow.newEmail') }}</b><small>{{ translation.translate('workflow.newEmailDetail') }}</small></div><em>✓</em></div><i></i>
+      <div class="node ai-node"><span class="node-icon ai">✦</span><div><b>{{ translation.translate('workflow.aiAnalysis') }}</b><small>{{ translation.translate('workflow.aiAnalysisDetail') }}</small></div><em>✓</em></div><i></i>
+      <div class="node"><span class="node-icon sheet">▦</span><div><b>{{ translation.translate('workflow.updateData') }}</b><small>{{ translation.translate('workflow.updateDataDetail') }}</small></div><em>✓</em></div>
     </div>
     <div class="foot"><span>{{ translation.translate('workflow.lastRun') }}</span><b><i></i> {{ translation.translate('workflow.success') }}</b></div>
   </div>

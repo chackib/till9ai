@@ -1,65 +1,137 @@
 {
   "language": { "name": "Français", "code": "FR" },
-  "meta": { "title": "Till 9 AI | Automatisation et IA pour votre entreprise", "description": "Solutions d'automatisation AI et n8n, chatbots et service client pour les entreprises ambitieuses." },
+  "meta": {
+    "title": "Till 9 AI | Plus de temps pour vos clients",
+    "description": "Gagnez du temps, répondez plus vite et ne laissez plus passer une demande client. Consultation gratuite pour commerces, salles de sport et boutiques en ligne."
+  },
   "nav": {
     "ariaLabel": "Navigation principale",
     "homeAriaLabel": "Till 9 AI - Accueil",
     "openMenu": "Ouvrir le menu",
-    "services": "Services",
-    "process": "Notre méthode",
-    "whyUs": "Pourquoi nous",
+    "services": "Vos bénéfices",
+    "process": "Comment ça marche",
+    "whyUs": "Vos résultats",
     "contact": "Contact",
-    "startProject": "Démarrer votre projet",
+    "startProject": "Réserver ma consultation",
     "languageSelector": "Choisir la langue"
   },
   "hero": {
-    "eyebrow": "Nous construisons des systèmes qui travaillent pour vous",
-    "title": "Moins de temps sur les tâches.",
-    "titleAccent": "Plus de temps pour grandir.",
-    "description": "Nous concevons des automatisations intelligentes qui connectent vos outils, réduisent les erreurs et transforment les tâches répétitives en systèmes disponibles 24h/24.",
-    "consultation": "Obtenir une consultation gratuite",
-    "discover": "Découvrir nos services",
-    "trustTitle": "Des solutions conçues pour votre activité",
-    "trustDescription": "De l'idée à un système prêt à l'emploi"
+    "eyebrow": "Plus de temps pour votre activité",
+    "title": "Gagnez du temps.",
+    "titleAccent": "Concentrez-vous sur vos clients.",
+    "description": "Vos messages, rendez-vous et tâches répétitives sont pris en charge, même après la fermeture. Vous travaillez plus sereinement sans agrandir votre équipe.",
+    "consultation": "Réserver ma consultation gratuite",
+    "discover": "Voir ce que vous gagnez",
+    "trustTitle": "Une solution adaptée à votre quotidien",
+    "trustDescription": "Simple à utiliser, claire et pensée pour votre activité"
   },
-  "tools": { "ariaLabel": "Outils avec lesquels nous travaillons", "title": "Nous travaillons avec vos outils préférés" },
+  "tools": {
+    "ariaLabel": "Les activités que nous accompagnons",
+    "title": "Pensé pour votre activité",
+    "localShops": "Commerces locaux",
+    "gyms": "Salles de sport",
+    "ecommerce": "Boutiques en ligne",
+    "localServices": "Services de proximité"
+  },
   "services": {
-    "eyebrow": "Ce que nous proposons",
-    "title": "Une automatisation qui comprend votre activité,",
-    "titleAccent": "et accélère votre croissance.",
-    "mainBadge": "Service principal",
-    "discover": "Découvrir la solution",
-    "description": "Des solutions concrètes qui partent de vos défis quotidiens et aboutissent à un système clair, rapide et évolutif."
+    "eyebrow": "Des résultats concrets",
+    "title": "Moins de tâches répétitives.",
+    "titleAccent": "Plus de temps pour vendre.",
+    "mainBadge": "Le choix le plus demandé",
+    "discover": "Demander ma consultation gratuite",
+    "description": "Un commerçant suit ses demandes sans tableur. Une salle de sport répond aux questions même le soir, et une boutique en ligne traite ses commandes plus vite."
   },
   "serviceCatalog": {
-    "automation": { "description": "Nous transformons vos tâches répétitives en workflows automatisés rapides, clairs et fiables.", "bullets": { "dataEntry": "Automatisation de la saisie de données", "gmailSheets": "Connexion de Gmail à Google Sheets", "reports": "Rapports et notifications automatiques" } },
-    "chatbots": { "description": "Un assistant intelligent qui comprend les questions de vos clients et répond à partir de vos données.", "bullets": { "support": "Assistance client instantanée", "leads": "Qualification des prospects", "integration": "Connexion à votre site et vos outils" } },
-    "support": { "description": "Une expérience de service plus rapide grâce à l'organisation des demandes, réponses et suivis.", "bullets": { "classify": "Classement automatique des messages", "tickets": "Création et suivi des tickets", "alerts": "Alertes à l'équipe au bon moment" } }
+    "automation": {
+      "title": "Vos tâches se font seules",
+      "description": "Les informations passent au bon endroit sans copie manuelle. Vous évitez les oublis et récupérez du temps chaque semaine.",
+      "bullets": {
+        "dataEntry": "Les formulaires clients sont classés automatiquement",
+        "gmailSheets": "Les demandes reçues sont ajoutées à votre suivi",
+        "reports": "Vous recevez un résumé clair chaque jour"
+      }
+    },
+    "chatbots": {
+      "title": "Chaque client reçoit une réponse",
+      "description": "Vos clients obtiennent une réponse rapide, même le soir ou le week-end. Vous gardez les demandes importantes sans rester devant votre téléphone.",
+      "bullets": {
+        "support": "Réponses immédiates aux questions fréquentes",
+        "leads": "Coordonnées récupérées avant qu'un client parte",
+        "integration": "Prise de rendez-vous depuis votre site"
+      }
+    },
+    "support": {
+      "title": "Chaque demande reste bien suivie",
+      "description": "Les messages sont organisés et la bonne personne sait quoi faire. Vos clients reçoivent une réponse sans devoir vous relancer.",
+      "bullets": {
+        "classify": "Questions, commandes et rendez-vous bien séparés",
+        "tickets": "Chaque demande garde son statut et son historique",
+        "alerts": "Votre équipe est prévenue au bon moment"
+      }
+    }
   },
-  "workflow": { "ariaLabel": "Exemple visuel d'un workflow automatisé", "active": "Workflow actif", "newEmail": "Nouvel e-mail", "aiAnalysis": "Analyse par intelligence artificielle", "updateData": "Mise à jour des données", "lastRun": "Dernière exécution : maintenant", "success": "Exécution réussie", "savedHours": "heures économisées par semaine", "automated": "Automatisé" },
+  "workflow": {
+    "ariaLabel": "Exemple d'une demande client traitée sans attente",
+    "active": "Un client vous contacte",
+    "newEmail": "Nouvelle demande client",
+    "newEmailDetail": "Reçue après la fermeture",
+    "aiAnalysis": "Réponse envoyée immédiatement",
+    "aiAnalysisDetail": "Le client reçoit les bonnes informations",
+    "updateData": "Rendez-vous ajouté",
+    "updateDataDetail": "Votre agenda est déjà à jour",
+    "lastRun": "Dernière demande : à l'instant",
+    "success": "Client pris en charge",
+    "savedHours": "heures récupérées chaque semaine",
+    "automated": "Traité sans attente"
+  },
   "process": {
-    "eyebrow": "Une méthode claire", "title": "Du désordre au système", "titleAccent": "en 3 étapes.",
+    "eyebrow": "Simple du début à la fin",
+    "title": "Des résultats visibles",
+    "titleAccent": "en trois étapes simples.",
     "steps": {
-      "understand": { "title": "Comprendre le processus", "description": "Nous identifions les pertes de temps et les possibilités d'amélioration." },
-      "build": { "title": "Construire et tester", "description": "Nous concevons le workflow et testons chaque scénario avant livraison." },
-      "deliver": { "title": "Livrer et faire évoluer", "description": "Nous expliquons et documentons le système, puis restons disponibles pour son évolution." }
+      "understand": {
+        "title": "Nous observons votre quotidien",
+        "description": "Vous nous montrez les messages, rendez-vous ou commandes qui vous prennent trop de temps."
+      },
+      "build": {
+        "title": "Vous validez une solution simple",
+        "description": "Nous préparons une première version avec vos vrais cas clients, puis vous la testez."
+      },
+      "deliver": {
+        "title": "Vous gagnez du temps",
+        "description": "Votre équipe sait quoi faire et nous restons disponibles si votre activité évolue."
+      }
     }
   },
   "stats": {
-    "alwaysOn": { "title": "Des systèmes toujours actifs", "description": "Même lorsque votre équipe n'est pas au bureau." },
-    "errors": { "title": "Moins d'erreurs manuelles", "description": "Un flux de données organisé et précis entre vos outils." },
-    "time": { "title": "Heures récupérées chaque semaine", "description": "Pour une équipe concentrée sur les clients et la croissance." }
+    "alwaysOn": {
+      "value": "7j/7",
+      "title": "Disponible même après fermeture",
+      "description": "Un futur membre peut demander les tarifs de votre salle le soir et recevoir une réponse sans attendre."
+    },
+    "errors": {
+      "value": "0 oubli",
+      "title": "Chaque demande reste suivie",
+      "description": "Une commande, un rendez-vous ou une question client ne disparaît plus dans votre boîte de réception."
+    },
+    "time": {
+      "value": "+10h",
+      "title": "Plus de temps pour vendre",
+      "description": "Votre équipe se concentre sur l'accueil, les ventes et la fidélisation plutôt que sur la saisie."
+    }
   },
   "contact": {
-    "eyebrow": "Vous êtes prêt ?",
-    "title": "Faites travailler votre entreprise intelligemment.",
-    "description": "Parlez-nous d'une tâche répétitive et nous vous proposerons la première étape pour l'automatiser.",
-    "button": "Parler avec nous",
-    "whatsappButton": "Nous contacter sur WhatsApp",
-    "emailButton": "Nous envoyer un e-mail",
-    "emailSubject": "Demande de consultation en automatisation - Till 9 AI",
-    "emailBody": "Bonjour Till 9 AI, je souhaite discuter d'un projet d'automatisation pour mon entreprise.",
-    "whatsappMessage": "Bonjour Till 9 AI, je souhaite discuter d'un projet d'automatisation pour mon entreprise."
+    "eyebrow": "Votre première étape est gratuite",
+    "title": "Votre temps mérite mieux.",
+    "description": "Présentez-nous une tâche qui vous ralentit. Vous repartirez avec une recommandation claire, sans engagement.",
+    "button": "Réserver ma consultation gratuite",
+    "whatsappButton": "Réserver sur WhatsApp",
+    "emailButton": "Réserver par e-mail",
+    "emailSubject": "Demande de consultation gratuite - Till 9 AI",
+    "emailBody": "Bonjour Till 9 AI, je souhaite réserver une consultation gratuite pour gagner du temps dans mon activité.",
+    "whatsappMessage": "Bonjour Till 9 AI, je souhaite réserver une consultation gratuite pour gagner du temps dans mon activité."
   },
-  "footer": { "tagline": "Solutions d'automatisation et d'IA pour les entreprises ambitieuses." }
+  "footer": {
+    "tagline": "Plus de temps, moins de tâches répétitives, aucun client oublié."
+  }
 }

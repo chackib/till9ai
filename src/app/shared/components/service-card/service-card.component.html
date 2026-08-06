@@ -1,7 +1,7 @@
 <article class="card" [class.featured]="service().featured">
   <div class="card-top"><span class="icon">{{ service().icon }}</span><span class="number">{{ service().number }}</span></div>
   @if (service().featured) { <span class="badge">{{ translation.translate('services.mainBadge') }} ★</span> }
-  <h3>{{ service().title }}</h3>
+  <h3>{{ translation.translate(service().titleKey) }}</h3>
   <p>{{ translation.translate(service().descriptionKey) }}</p>
   <ul>@for (bulletKey of service().bulletKeys; track bulletKey) { <li>{{ translation.translate(bulletKey) }}</li> }</ul>
   <a href="#contact">{{ translation.translate('services.discover') }} <span>←</span></a>

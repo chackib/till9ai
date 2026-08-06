@@ -11,7 +11,7 @@ export class TranslationService {
   private readonly document = inject(DOCUMENT);
   private readonly title = inject(Title);
   private readonly meta = inject(Meta);
-  private readonly storageKey = 'till9-language';
+  private readonly storageKey = 'till9-language-v2';
   private readonly translations = signal<TranslationDictionary>({});
 
   readonly languages: readonly LanguageOption[] = [
@@ -78,7 +78,7 @@ export class TranslationService {
 
   private readStoredLanguage(): LanguageCode {
     const stored = localStorage.getItem(this.storageKey);
-    return this.isSupported(stored) ? stored : 'ar';
+    return this.isSupported(stored) ? stored : 'fr';
   }
 
   private isSupported(language: string | null): language is LanguageCode {

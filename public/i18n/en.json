@@ -22,7 +22,7 @@
     "trustTitle": "Solutions designed for your business",
     "trustDescription": "From an idea to a ready-to-use system"
   },
-  "tools": { "ariaLabel": "Tools we work with", "title": "We work with your favorite tools" },
+  "tools": { "ariaLabel": "Businesses we support", "title": "Designed for your business", "localShops": "Local shops", "gyms": "Gyms", "ecommerce": "Online stores", "localServices": "Local services" },
   "services": {
     "eyebrow": "What we offer",
     "title": "Automation that understands your business,",
@@ -32,11 +32,11 @@
     "description": "Practical solutions that begin with your daily challenges and end with a clear, fast, scalable system."
   },
   "serviceCatalog": {
-    "automation": { "description": "We turn repetitive business tasks into fast, clear, and reliable automated workflows.", "bullets": { "dataEntry": "Automated data entry", "gmailSheets": "Connect Gmail with Google Sheets", "reports": "Automatic reports and notifications" } },
-    "chatbots": { "description": "An intelligent assistant that understands customer questions and answers using your business information.", "bullets": { "support": "Instant customer support", "leads": "Lead qualification", "integration": "Connect with your website and tools" } },
-    "support": { "description": "A faster service experience by organizing requests, responses, and follow-ups.", "bullets": { "classify": "Automatic message classification", "tickets": "Create and track tickets", "alerts": "Alert the team at the right time" } }
+    "automation": { "title": "Your tasks complete themselves", "description": "We turn repetitive business tasks into fast, clear, and reliable automated workflows.", "bullets": { "dataEntry": "Automated data entry", "gmailSheets": "Connect Gmail with Google Sheets", "reports": "Automatic reports and notifications" } },
+    "chatbots": { "title": "Every customer gets an answer", "description": "An intelligent assistant that understands customer questions and answers using your business information.", "bullets": { "support": "Instant customer support", "leads": "Lead qualification", "integration": "Connect with your website and tools" } },
+    "support": { "title": "Every request stays on track", "description": "A faster service experience by organizing requests, responses, and follow-ups.", "bullets": { "classify": "Automatic message classification", "tickets": "Create and track tickets", "alerts": "Alert the team at the right time" } }
   },
-  "workflow": { "ariaLabel": "Visual example of an automated workflow", "active": "Active workflow", "newEmail": "New email", "aiAnalysis": "AI analysis", "updateData": "Update data", "lastRun": "Last run: now", "success": "Completed successfully", "savedHours": "hours saved every week", "automated": "Automated" },
+  "workflow": { "ariaLabel": "Visual example of an automated workflow", "active": "Active workflow", "newEmail": "New email", "newEmailDetail": "A customer request arrives", "aiAnalysis": "AI analysis", "aiAnalysisDetail": "The right response is prepared", "updateData": "Update data", "updateDataDetail": "The customer record is updated", "lastRun": "Last run: now", "success": "Completed successfully", "savedHours": "hours saved every week", "automated": "Automated" },
   "process": {
     "eyebrow": "A clear process", "title": "From chaos to a system", "titleAccent": "in 3 steps.",
     "steps": {
@@ -46,9 +46,9 @@
     }
   },
   "stats": {
-    "alwaysOn": { "title": "Systems that never stop", "description": "Even when your team is out of the office." },
-    "errors": { "title": "Fewer manual errors", "description": "Organized, accurate data flow between your tools." },
-    "time": { "title": "Hours recovered every week", "description": "So your team can focus on customers and growth." }
+    "alwaysOn": { "value": "24/7", "title": "Systems that never stop", "description": "Even when your team is out of the office." },
+    "errors": { "value": "-80%", "title": "Fewer manual errors", "description": "Organized, accurate data flow between your tools." },
+    "time": { "value": "+10h", "title": "Hours recovered every week", "description": "So your team can focus on customers and growth." }
   },
   "contact": {
     "eyebrow": "Are you ready?",

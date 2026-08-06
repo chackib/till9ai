@@ -5,17 +5,17 @@ import { Service } from '../models/service.model';
 export class ServiceCatalogService {
   private readonly catalog = signal<readonly Service[]>([
     {
-      id: 'automation', number: '01', icon: '⌘', title: 'AI & n8n Automation', featured: true,
+      id: 'automation', number: '01', icon: '⌘', titleKey: 'serviceCatalog.automation.title', featured: true,
       descriptionKey: 'serviceCatalog.automation.description',
       bulletKeys: ['serviceCatalog.automation.bullets.dataEntry', 'serviceCatalog.automation.bullets.gmailSheets', 'serviceCatalog.automation.bullets.reports']
     },
     {
-      id: 'chatbots', number: '02', icon: '✦', title: 'AI Chatbots',
+      id: 'chatbots', number: '02', icon: '✦', titleKey: 'serviceCatalog.chatbots.title',
       descriptionKey: 'serviceCatalog.chatbots.description',
       bulletKeys: ['serviceCatalog.chatbots.bullets.support', 'serviceCatalog.chatbots.bullets.leads', 'serviceCatalog.chatbots.bullets.integration']
     },
     {
-      id: 'support', number: '03', icon: '↗', title: 'Customer Service',
+      id: 'support', number: '03', icon: '↗', titleKey: 'serviceCatalog.support.title',
       descriptionKey: 'serviceCatalog.support.description',
       bulletKeys: ['serviceCatalog.support.bullets.classify', 'serviceCatalog.support.bullets.tickets', 'serviceCatalog.support.bullets.alerts']
     }
