@@ -1,0 +1,26 @@
+@let t = translation;
+<button #launcher class="launcher" [hidden]="open" [attr.aria-label]="t.translate('chat.open')"
+        (click)="open = true; focus(input)">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+    <path d="M21 11.5a9 9 0 0 1-13 8L3 21l1.5-5A9 9 0 1 1 21 11.5Z"/>
+    <path d="M8 11.5h.1m3.9 0h.1m3.9 0h.1" stroke-linecap="round" stroke-width="2.5"/>
+  </svg>
+</button>
+<section [hidden]="!open" aria-label="Till 9 AI" (keydown.escape)="close.click()">
+  <header>Till 9 AI
+    <button #close [attr.aria-label]="t.translate('chat.close')" (click)="open = false; focus(launcher)">×</button>
+  </header>
+  <div role="log" #history>
+    <p>{{ t.translate('chat.hello') }}</p>
+    @for (item of messages(); track item) {
+      <p [class.mine]="item.mine" dir="auto">{{ item.text }}</p>
+    }
+    @if (pending()) { <small>{{ t.translate('chat.wait') }}</small> }
+    @if (failed()) { <small role="alert">{{ t.translate('chat.error') }}</small> }
+  </div>
+  <form (ngSubmit)="send(); input.focus()">
+    <input #input name="message" [(ngModel)]="draft" [readOnly]="pending()" dir="auto"
+           [placeholder]="t.translate('chat.input')" [attr.aria-label]="t.translate('chat.input')">
+    <button [disabled]="pending() || !draft.trim()">{{ t.translate('chat.send') }}</button>
+  </form>
+</section>

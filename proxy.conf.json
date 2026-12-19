@@ -1,0 +1,7 @@
+{
+  "/api": {
+    "target": "https://ai-agent-springboot.onrender.com/",
+    "secure": true,
+    "changeOrigin": true
+  }
+}

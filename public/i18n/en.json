@@ -1,4 +1,13 @@
 {
+  "chat": {
+    "open": "Open chat",
+    "close": "Close",
+    "hello": "How can I help?",
+    "input": "Your message",
+    "send": "Send",
+    "wait": "Thinking…",
+    "error": "Couldn’t send. Please try again."
+  },
   "language": { "name": "English", "code": "EN" },
   "meta": { "title": "Till 9 AI | Automation and AI for your business", "description": "AI and n8n automation, chatbots, and customer-service solutions for ambitious businesses." },
   "nav": {

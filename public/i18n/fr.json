@@ -1,4 +1,13 @@
 {
+  "chat": {
+    "open": "Ouvrir le chat",
+    "close": "Fermer",
+    "hello": "Comment puis-je vous aider ?",
+    "input": "Votre message",
+    "send": "Envoyer",
+    "wait": "En cours…",
+    "error": "Envoi impossible. Réessayez."
+  },
   "language": { "name": "Français", "code": "FR" },
   "meta": {
     "title": "Till 9 AI | Plus de temps pour vos clients",

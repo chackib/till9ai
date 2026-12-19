@@ -1,15 +1,15 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "till9ai",
-  "compatibility_date": "2026-07-31",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-08-06",
   "observability": {
     "enabled": true
   },
   "assets": {
     "directory": "dist/till9ai/browser/",
-    "not_found_handling": "single-page-application"
-  },
-  "compatibility_flags": [
-    "nodejs_compat"
-  ]
+    "not_found_handling": "single-page-application",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  }
 }
