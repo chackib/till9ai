@@ -19,6 +19,7 @@ export class ChatComponent {
   readonly failed = signal(false);
   open = false;
   draft = '';
+  private readonly conversationId = this.getOrCreateConversationId();
 
   private readonly injector = inject(Injector);
   private readonly history = viewChild.required<ElementRef<HTMLElement>>('history');
@@ -45,7 +46,11 @@ export class ChatComponent {
     this.scrollToLatest();
     try {
       const { reply } = await firstValueFrom(
-        this.http.post<{ reply: string }>('/api/task-agent/chat', { message }, { timeout: 60000 })
+        this.http.post<{ reply: string }>(
+          '/api/task-agent/chat',
+          { message, conversationId: this.conversationId },
+          { timeout: 60000 }
+        )
       );
       if (typeof reply !== 'string' || !reply.trim()) throw new Error('Empty reply');
       this.messages.update(items => [...items, { text: reply, mine: false }]);
@@ -57,5 +62,15 @@ export class ChatComponent {
       this.pending.set(false);
       this.scrollToLatest();
     }
+  }
+
+  private getOrCreateConversationId(): string {
+    const storageKey = 'till9-chat-conversation-id';
+    const existing = sessionStorage.getItem(storageKey);
+    if (existing) return existing;
+
+    const conversationId = crypto.randomUUID();
+    sessionStorage.setItem(storageKey, conversationId);
+    return conversationId;
   }
 }
