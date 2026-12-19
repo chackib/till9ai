@@ -1,0 +1,98 @@
+<main class="admin" dir="ltr">
+  @if (!auth.authenticated()) {
+    <section class="login-card">
+      <a class="brand" href="/">Till 9 <span>AI</span></a>
+      <p class="eyebrow">PRIVATE ADMIN AREA</p>
+      <h1>Welcome back</h1>
+      <p class="intro">Sign in to review potential customers captured by your assistant.</p>
+
+      <form (ngSubmit)="login()">
+        <label>
+          Username
+          <input name="username" [(ngModel)]="username" autocomplete="username" required />
+        </label>
+        <label>
+          Password
+          <input name="password" [(ngModel)]="password" type="password" autocomplete="current-password" required />
+        </label>
+        @if (error()) { <p class="error" role="alert">{{ error() }}</p> }
+        <button type="submit" [disabled]="loading()">
+          {{ loading() ? 'Signing in…' : 'Sign in securely' }}
+        </button>
+      </form>
+    </section>
+  } @else {
+    <section class="dashboard">
+      <header>
+        <div>
+          <a class="brand" href="/">Till 9 <span>AI</span></a>
+          <p>Lead management</p>
+        </div>
+        <button class="quiet" type="button" (click)="logout()">Sign out</button>
+      </header>
+
+      <div class="heading">
+        <div>
+          <p class="eyebrow">CUSTOMER OPPORTUNITIES</p>
+          <h1>Potential clients</h1>
+          <p>{{ leads().length }} captured {{ leads().length === 1 ? 'lead' : 'leads' }}</p>
+        </div>
+        <button type="button" class="refresh" (click)="loadLeads()" [disabled]="loading()">
+          {{ loading() ? 'Refreshing…' : 'Refresh' }}
+        </button>
+      </div>
+
+      <div class="toolbar">
+        <input
+          type="search"
+          placeholder="Search name, business, email or need"
+          [ngModel]="query()"
+          (ngModelChange)="query.set($event)"
+          aria-label="Search potential clients"
+        />
+      </div>
+
+      @if (error()) { <p class="error panel-error" role="alert">{{ error() }}</p> }
+
+      @if (!loading() && filteredLeads().length === 0) {
+        <div class="empty">
+          <h2>No clients found</h2>
+          <p>{{ query() ? 'Try another search.' : 'New leads captured by the assistant will appear here.' }}</p>
+        </div>
+      } @else {
+        <div class="lead-grid">
+          @for (lead of filteredLeads(); track lead.id) {
+            <article class="lead-card">
+              <div class="lead-top">
+                <div class="avatar">{{ lead.name.charAt(0).toUpperCase() }}</div>
+                <div>
+                  <h2>{{ lead.name }}</h2>
+                  <p>{{ lead.businessType }}</p>
+                </div>
+                <span class="status">{{ lead.status }}</span>
+              </div>
+
+              <div class="need">
+                <span>Business need</span>
+                <p>{{ lead.problem }}</p>
+              </div>
+
+              <dl>
+                @if (lead.email) {
+                  <div><dt>Email</dt><dd><a [href]="'mailto:' + lead.email">{{ lead.email }}</a></dd></div>
+                }
+                @if (lead.phone) {
+                  <div><dt>Phone</dt><dd><a [href]="'tel:' + lead.phone">{{ lead.phone }}</a></dd></div>
+                }
+                <div><dt>Preferred contact</dt><dd>{{ lead.preferredContact || 'Not specified' }}</dd></div>
+                <div><dt>Language</dt><dd>{{ lead.language?.toUpperCase() || '—' }}</dd></div>
+              </dl>
+
+              <footer>Received {{ lead.createdAt | date:'medium' }}</footer>
+            </article>
+          }
+        </div>
+      }
+    </section>
+  }
+</main>
